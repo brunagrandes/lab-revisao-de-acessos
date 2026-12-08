@@ -1,0 +1,17 @@
+regra,severidade,usuario,sistema,perfil,detalhe
+Login após o desligamento,Crítica,roberto.dias,Nuvem de Projetos,Edição,"Desligado em 2026-08-15, último login em 2026-10-02"
+Conflito de segregação de funções,Alta,carlos.mendes,ERP,Aprovador de pagamentos + Cadastro de fornecedores,A mesma pessoa cadastra fornecedor e aprova o pagamento
+Conta ativa de desligado,Alta,eduardo.freitas,E-mail,Usuário,Desligado em 2026-10-31
+Conta ativa de desligado,Alta,eduardo.freitas,ERP,Lançamento,Desligado em 2026-10-31
+Conta ativa de desligado,Alta,larissa.pinto,E-mail,Usuário,Desligado em 2026-09-30
+Conta ativa de desligado,Alta,larissa.pinto,Nuvem de Projetos,Edição,Desligado em 2026-09-30
+Conta compartilhada,Alta,estagiario,E-mail,Usuário,Não permite saber quem fez cada ação
+Conta compartilhada,Alta,obra01,Nuvem de Projetos,Edição,Não permite saber quem fez cada ação
+Privilegiado sem MFA,Alta,ana.ribeiro,ERP,Aprovador de pagamentos,Perfil sensível sem autenticação multifator
+Privilegiado sem MFA,Alta,suporte.erp,ERP,Administrador,Perfil sensível sem autenticação multifator
+Privilégio incompatível com o cargo,Alta,fernanda.lima,ERP,Aprovador de pagamentos,Arquiteta (Projetos) com perfil Aprovador de pagamentos
+Privilégio incompatível com o cargo,Alta,lucas.ferreira,Nuvem de Projetos,Administrador,Estagiário de Projetos (Projetos) com perfil Administrador
+Conta sem uso,Média,fernanda.lima,ERP,Aprovador de pagamentos,151 dias sem login
+Conta sem uso,Média,tatiane.gomes,Nuvem de Projetos,Leitura,173 dias sem login
+Terceiro sem prazo de acesso,Média,consultoria.bim,Nuvem de Projetos,Edição,Acesso sem data de término
+Terceiro sem prazo de acesso,Média,suporte.erp,ERP,Administrador,Acesso sem data de término
