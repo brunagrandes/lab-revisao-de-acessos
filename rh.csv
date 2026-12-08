@@ -1,0 +1,18 @@
+nome,cargo,setor,situacao,data_desligamento
+Ana Paula Ribeiro,Diretora Financeira,Financeiro,Ativo,
+Carlos Mendes,Analista Financeiro,Financeiro,Ativo,
+Juliana Costa,Assistente Financeira,Financeiro,Ativo,
+Ricardo Alves,Engenheiro Civil,Obras,Ativo,
+Fernanda Lima,Arquiteta,Projetos,Ativo,
+Marcos Teixeira,Analista de TI,TI,Ativo,
+Patrícia Souza,Coordenadora de RH,RH,Ativo,
+Lucas Ferreira,Estagiário de Projetos,Projetos,Ativo,
+Beatriz Rocha,Engenheira de Obras,Obras,Ativo,
+Gustavo Martins,Comprador,Suprimentos,Ativo,
+Camila Duarte,Assistente de Suprimentos,Suprimentos,Ativo,
+Rafael Nunes,Gerente de Projetos,Projetos,Ativo,
+Tatiane Gomes,Recepcionista,Administrativo,Ativo,
+Diego Carvalho,Técnico de Segurança do Trabalho,Obras,Ativo,
+Roberto Dias,Engenheiro Civil,Obras,Desligado,2026-08-15
+Larissa Pinto,Arquiteta,Projetos,Desligado,2026-09-30
+Eduardo Freitas,Analista Financeiro,Financeiro,Desligado,2026-10-31
