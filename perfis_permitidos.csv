@@ -1,0 +1,10 @@
+setor,sistema,perfis_permitidos
+Financeiro,ERP,Lançamento;Cadastro de fornecedores;Aprovador de pagamentos;Consulta
+Suprimentos,ERP,Pedido de compra;Consulta
+TI,ERP,Administrador
+TI,Nuvem de Projetos,Administrador
+TI,E-mail,Administrador
+Projetos,Nuvem de Projetos,Leitura;Edição
+Obras,Nuvem de Projetos,Leitura;Edição
+Administrativo,Nuvem de Projetos,Leitura
+*,E-mail,Usuário
